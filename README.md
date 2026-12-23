@@ -5,12 +5,12 @@ Jogue em: https://metalsite.github.io/cronicas-gatos-das-sombras/
 
 ## O jogo
 
-- 10 capítulos, 111 cenas numeradas, 257 escolhas, 37 testes de d20, 9 combates estratégicos e 6 finais.
+- 10 capítulos + capítulo bônus, 134 cenas numeradas, 322 escolhas, testes de d20, combates estratégicos, 6 finais + bônus, Novo Jogo+ e galeria de finais/conquistas.
 - 9 gatos jogáveis (Bobtail, Maine Coon, Siamês, Bengal, Ragdoll, Scottish Fold, Sphynx, Persa e Angorá), 6 atributos e habilidade especial.
 - 5 clãs com brasão, território, filosofia, líder e segredo; reputação viva.
 - 10 yokai do folclore japonês com papel narrativo (kitsune, tanuki, tengu, oni, yurei, bakeneko, nekomata, yuki-onna, jorogumo, ryujin).
 - Inventário, 14 pistas, diário de investigação, relações, XP/evolução, missões secundárias, conquistas, mapa que desbloqueia e histórico de decisões.
-- Ilustração original em toda cena, coerente com o texto.
+- Ilustração original única em cada uma das 134 cenas, coerente com o texto.
 - Trilha sonora original com temas por situação e efeitos sonoros (ver CREDITOS-AUDIO.md).
 - Salvamento automático em `localStorage` + código de partida para outro aparelho.
 
@@ -19,6 +19,7 @@ Jogue em: https://metalsite.github.io/cronicas-gatos-das-sombras/
 - `index.html` — o jogo completo em arquivo único (HTML/CSS/JS, ilustrações WebP embutidas, trilha sintetizada via WebAudio). Sem servidor, sem banco de dados, sem dependências pagas.
 - `README.md` — este arquivo.
 - `CREDITOS-AUDIO.md` — créditos e licenças de áudio e arte.
+- `sw.js` — service worker do PWA (instalável/offline após a primeira visita).
 
 ## Publicação (GitHub Pages)
 
